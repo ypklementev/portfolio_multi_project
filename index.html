@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-inner">
+            <a href="#" class="logo">
+                <div class="logo-icon"></div>
+                <span class="logo-text">Web<span class="logo-accent">Portfolio</span></span>
+            </a>
+
+            <div class="desktop-menu">
+                <a href="#banner" class="nav-link">Главная</a>
+                <a href="#projects" class="nav-link">Проекты</a>
+                <a href="#contact" class="nav-link">Контакты</a>
+            </div>
+
+            <div class="nav-icons">
+                <button class="mobile-menu-btn">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <!-- БАННЕР: ОПИСАНИЕ СЛЕВА | КАРТИНКА СПРАВА -->
+        <section id="banner" class="banner">
+            <div class="banner-wrapper">
+                <div class="banner-left">
+                    <span class="banner-badge">Главный проект модуля</span>
+                    <h1 class="banner-title">
+                        Магазин магии <br>
+                        <span>«Лавка Артефактов»</span>
+                    </h1>
+                    <p class="banner-description">
+                        Сайт в стилистике вселенной Гарри Поттера с волшебной атмосферой
+                    </p>
+
+                    <div class="banner-text">
+                        <p><strong>Цель проекта:</strong> Создать тематический интернет-магазин магических товаров,
+                            который полностью погружает пользователя в атмосферу волшебства. Ученики применили
+                            современные CSS-технологии: <strong>3D-трансформации</strong>, <strong>стеклянную
+                                морфологию</strong>, <strong>анимированные градиенты и адаптивную вёрстку</strong>.</p>
+
+                        <p><strong>Особенности реализации:</strong> Фиксированная навигация с эффектом стекла,
+                            3D-переворачивающиеся карточки категорий (палочки, зелья, артефакты), карточки товаров с
+                            hover-эффектами, форма подписки «Совиная почта», парящие анимированные частицы и золотые
+                            градиенты с бликами.</p>
+
+                        <p><strong>Что изучили ученики:</strong> Работу с CSS-анимациями (@keyframes), свойство
+                            backdrop-filter для создания стеклянного эффекта, transform: rotateY() для 3D-карточек,
+                            градиентные тексты, позиционирование элементов, адаптивную вёрстку через медиазапросы,
+                            Flexbox и Grid.</p>
+                    </div>
+
+                    <a href="project6 /index.html" class="banner-button">
+                        Смотреть проект →
+                    </a>
+                </div>
+
+                <div class="banner-right">
+                    <div class="banner-image">
+                        <img src="images/project6_image.png" alt="Лавка Артефактов">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕКЦИЯ С КАРТОЧКАМИ ПРОЕКТОВ -->
+        <section id="projects">
+            <div class="section-header">
+                <h2 class="section-title">Наши проекты</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle">6 работ, созданных в течение курса</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- ПРОЕКТ 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/project1_image.png" alt="Визитка Ивана Иванова">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Визитка | Иван Иванов</h3>
+                        <div class="project-tech">
+                            <span class="tech-badge">Google Fonts</span>
+                            <span class="tech-badge">Font Awesome</span>
+                            <span class="tech-badge">Flexbox</span>
+                        </div>
+                        <p class="project-description">Личный сайт-визитка начинающего веб-разработчика. Подключение
+                            шрифтов, иконки, стилизация хобби и контактов.</p>
+                        <a href="project1/index.html" class="project-button">Смотреть проект →</a>
+                    </div>
+                </div>
+
+                <!-- ПРОЕКТ 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/project2_image.png" alt="Летающие острова Эфирии">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Летающие острова Эфирии</h3>
+                        <div class="project-tech">
+                            <span class="tech-badge">Градиенты</span>
+                            <span class="tech-badge">Неон</span>
+                            <span class="tech-badge">Карточки</span>
+                        </div>
+                        <p class="project-description">Фэнтези-лендинг о мире парящих островов. Градиенты, неоновое
+                            свечение, карточки с изображениями, техно-стилистика.</p>
+                        <a href="project2/index.html" class="project-button">Смотреть проект →</a>
+                    </div>
+                </div>
+
+                <!-- ПРОЕКТ 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/project3_image.png" alt="Sushi Club">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Sushi Club</h3>
+                        <div class="project-tech">
+                            <span class="tech-badge">Flexbox</span>
+                            <span class="tech-badge">Адаптив</span>
+                            <span class="tech-badge">Гамбургер</span>
+                        </div>
+                        <p class="project-description">Лендинг доставки роллов. Flexbox-верстка, медиазапросы,
+                            гамбургер-меню, карточки товаров с характеристиками.</p>
+                        <a href="project3/index.html" class="project-button">Смотреть проект →</a>
+                    </div>
+                </div>
+
+                <!-- ПРОЕКТ 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/project4_image.png" alt="Super Geek Fest">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Super Geek Fest</h3>
+                        <div class="project-tech">
+                            <span class="tech-badge">CSS Grid</span>
+                            <span class="tech-badge">:has()</span>
+                            <span class="tech-badge">Адаптив</span>
+                        </div>
+                        <p class="project-description">Лендинг гик-фестиваля. Сложные Grid-сетки, адаптивная
+                            промо-галерея, интерактивная галерея с :has().</p>
+                        <a href="project4/index.html" class="project-button">Смотреть проект →</a>
+                    </div>
+                </div>
+
+                <!-- ПРОЕКТ 5 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/project5_image.png" alt="Viatours">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Viatours</h3>
+                        <div class="project-tech">
+                            <span class="tech-badge">Тур. лендинг</span>
+                            <span class="tech-badge">Grid</span>
+                            <span class="tech-badge">Hover-эффекты</span>
+                        </div>
+                        <p class="project-description">Туристический лендинг. Адаптивные сетки карточек, hover-эффекты,
+                            сложный многоуровневый футер.</p>
+                        <a href="project5/index.html" class="project-button">Смотреть проект →</a>
+                    </div>
+                </div>
+
+                <!-- ПРОЕКТ 6 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/project6_image.png" alt="Лавка Артефактов">
+                        <div class="image-overlay"></div>
+                    </div>
+                    <div class="project-content">
+                        <h3 class="project-title">Лавка Артефактов</h3>
+                        <div class="project-tech">
+                            <span class="tech-badge">3D Flip</span>
+                            <span class="tech-badge">Glassmorphism</span>
+                            <span class="tech-badge">Анимации</span>
+                        </div>
+                        <p class="project-description">Магазин магии в стиле Гарри Поттера. 3D-карточки, стеклянная
+                            навигация, анимированные градиенты, совиная почта.</p>
+                        <a href="project6 /index.html" class="project-button">Смотреть проект →</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <footer id="contact" class="footer">
+        <div class="footer-content">
+            <div class="footer-logo-small">
+                Web<span>Portfolio</span>
+            </div>
+            <div class="footer-contacts">
+                <a href="tel:+71234567890">+7 (123) 456-78-90</a>
+                <a href="mailto:portfolio@magicschool.ru">portfolio@magicschool.ru</a>
+                <a href="#">Косой переулок, д. 93</a>
+            </div>
+            <div class="footer-copyright">
+                © 2026 Портфолио ученических проектов. Все работы выполнены в рамках учебного курса.
+            </div>
+        </div>
+    </footer>
+    <script></script>
+</body>
+</html>
